@@ -2,12 +2,19 @@ owner: Longcao24
 repo: sate-uptime
 
 sites:
-  - name: Docs site
-    url: https://sate-docs.pages.dev
-  - name: Service monitor
-    url: https://sate-monitor.pages.dev
-  - name: Status (CF worker)
-    url: https://sate-status.longcao.workers.dev
+  # Apps clinicians use
+  - name: SATE Research
+    url: https://research.sate.agency
+  - name: SATE Clinic
+    url: https://clinic.sate.agency
+  - name: Clinic API
+    url: https://api.sate.agency/auth/v1/health
+    expectedStatusCodes:
+      - 200
+      - 401
+  - name: Website
+    url: https://sate.agency
+  # Research backend (Supabase). 401/404 = reachable: these endpoints need a key.
   - name: device-api
     url: https://zlgdpivcbmaodgokkdvz.functions.supabase.co/device-api/firmware/latest
     expectedStatusCodes:
@@ -31,17 +38,31 @@ sites:
     expectedStatusCodes:
       - 200
       - 404
+  # AI services behind ngrok. The service itself answers 404 at "/" (= up). When the tunnel or the service is gone,
+  # ngrok answers its own error page (ERR_NGROK_3200 offline = 404, ERR_NGROK_8012 = 502), so the body decides.
   - name: AI /process
     url: https://sate-v1-5.ngrok.io/
     expectedStatusCodes:
       - 200
       - 404
-      - 502
+    __dangerous__body_down: ERR_NGROK
+  - name: SATE Report (LSA)
+    url: https://sate-lsa-report.ngrok.app/
+    expectedStatusCodes:
+      - 200
+      - 404
+    __dangerous__body_down: ERR_NGROK
+  - name: Norms data (CHILDES)
+    url: https://childes-metrics.ngrok.app/
+    expectedStatusCodes:
+      - 200
+      - 404
+    __dangerous__body_down: ERR_NGROK
 
 status-website:
   name: SATE Status
   introTitle: "SATE service status"
-  introMessage: "Live status and 90-day uptime history for SATE services (recorder backend, apps, AI pipeline)."
+  introMessage: "Status and uptime history for SATE services: the web apps, the backend and the AI pipeline."
   navbar:
     - title: Status
       href: /
