@@ -85,7 +85,7 @@
     "time": 251,
     "timeDay": 280,
     "timeWeek": 292,
-    "timeMonth": 241,
+    "timeMonth": 242,
     "timeYear": 251,
     "dailyMinutesDown": {
       "2026-10-30": 401
@@ -125,7 +125,7 @@
     "time": 253,
     "timeDay": 100,
     "timeWeek": 94,
-    "timeMonth": 124,
+    "timeMonth": 126,
     "timeYear": 253,
     "dailyMinutesDown": {
       "2026-10-30": 401
@@ -145,7 +145,7 @@
     "time": 137,
     "timeDay": 189,
     "timeWeek": 130,
-    "timeMonth": 129,
+    "timeMonth": 128,
     "timeYear": 137,
     "dailyMinutesDown": {}
   },
@@ -155,15 +155,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sate-v1-5.ngrok.io.ico",
     "slug": "ai-process",
     "status": "up",
-    "uptime": "97.96%",
+    "uptime": "97.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.96%",
+    "uptimeYear": "97.97%",
     "time": 191,
     "timeDay": 181,
     "timeWeek": 156,
-    "timeMonth": 186,
+    "timeMonth": 189,
     "timeYear": 191,
     "dailyMinutesDown": {
       "2026-08-11": 1054,
@@ -177,35 +177,39 @@
     "url": "https://sate-lsa-report.ngrok.app/",
     "icon": "https://icons.duckduckgo.com/ip3/sate-lsa-report.ngrok.app.ico",
     "slug": "sate-report-lsa",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 162,
-    "timeDay": 200,
-    "timeWeek": 172,
-    "timeMonth": 162,
-    "timeYear": 162,
-    "dailyMinutesDown": {}
+    "time": 150,
+    "timeDay": 107,
+    "timeWeek": 152,
+    "timeMonth": 150,
+    "timeYear": 150,
+    "dailyMinutesDown": {
+      "2026-12-16": 0
+    }
   },
   {
     "name": "Norms data (CHILDES)",
     "url": "https://childes-metrics.ngrok.app/",
     "icon": "https://icons.duckduckgo.com/ip3/childes-metrics.ngrok.app.ico",
     "slug": "norms-data-childes",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 160,
-    "timeDay": 174,
-    "timeWeek": 176,
-    "timeMonth": 160,
-    "timeYear": 160,
-    "dailyMinutesDown": {}
+    "time": 148,
+    "timeDay": 94,
+    "timeWeek": 156,
+    "timeMonth": 148,
+    "timeYear": 148,
+    "dailyMinutesDown": {
+      "2026-12-16": 0
+    }
   }
 ]
